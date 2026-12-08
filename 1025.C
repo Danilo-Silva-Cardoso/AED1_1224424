@@ -1,3 +1,14 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algoritmo e Estrutura de Dados 2026S1
+Nome        : Danilo Da Silva Cardoso
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1025
+Data        : 05/12/2026
+Objetivo    : Ordenar os mármores e encontrar a primeira posição de cada número consultado usando busca binária
+Dificuldade : Implementar a busca binária retornando a primeira ocorrência em caso de números repetidos e configurar o qsort
+Uso de IA   : Perguntei onde estava errando e fui pedindo dicas através de perguntas, sem que ela me desse a resposta pronta
+-------------------------------------------------------------------------- */
+
 #include <stdio.h>
 #include <stdlib.h>
 
