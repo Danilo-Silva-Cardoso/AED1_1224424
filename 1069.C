@@ -6,6 +6,7 @@ Problema    : https://judge.beecrowd.com/pt/problems/view/1069
 Data        : 05/12/2026
 Objetivo    : Contagem de diamantes (<>) ignorando areia (.)
 Dificuldade : Adaptar a estrutura da pilha
+Uso de IA   : Perguntei onde estava errando e fui pedindo dicas através de perguntas, sem que ela me desse a resposta pronta
 -------------------------------------------------------------------------- */
 
 #include <stdio.h>
